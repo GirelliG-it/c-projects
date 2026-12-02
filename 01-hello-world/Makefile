@@ -5,10 +5,10 @@ TARGETS = hello
 
 all: $(TARGETS)
 
-hello: src/main.c
-	$(CC) $(CFLAGS) src/main.c -o hello
+hello: src/hello.c
+	$(CC) $(CFLAGS) src/hello.c -o hello
 
 clean:
-	rm -f $(TARGETS) src/main
+	rm -f $(TARGETS)
 
-.PHONY: all
+.PHONY: all clean
