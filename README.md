@@ -33,62 +33,16 @@ I write, compile, test, and debug the programs myself while using guided explana
 The later memory-focused lessons build progressively from addresses and pointer fundamentals to offsets, pointer arithmetic, raw byte buffers, alignment, buffer layouts, allocation lifetime, and memory safety.
 These lessons will explicitly distinguish defined behavior from implementation-defined, unspecified, and undefined behavior.
 
-## Repository structure
-
-Each numbered directory contains one C lesson and its source files. The `rust/` directory holds the Rust twins of the same lessons:
-
-```text
-.
-├── 01-hello-world
-├── 02-command-line-arguments
-├── 03-simple-calculator
-├── 04-loops
-├── 05-functions
-├── 06-header-files
-├── 07-arrays
-├── 08-object-sizes-and-sizeof
-├── 09-pointer-fundamentals
-├── docs
-├── rust
-│   └── lesson-01-hello-world
-└── rust-toolchain.toml
-```
-
-Generated executables and build artifacts are excluded from version control.
-
-```markdown
-## Building and running
-
-The C lessons require GCC and GNU Make. The Rust lessons require a Rust toolchain (rustup, with the version pinned in `rust-toolchain.toml`).
-
-Build and run a C lesson:
+## Development environment
+Build and run a Rust twin:
 
 ```bash
-make -C 01-hello-world
-./01-hello-world/hello
-```
-## Repository structure Rust
-
-├── 01-hello-world
-...
-├── 09-pointer-fundamentals
-├── docs
-├── rust
-│   └── lesson-01-hello-world
-└── rust-toolchain.toml
-```
-
-```
-Building and Running in Rust
-rustc run or cargo rin
-```
-```
-## Development environment
+cargo run --manifest-path rust/lesson-01-hello-world/Cargo.toml
 
 * CentOS Stream 10
 * GCC
 * GNU Make
-* * Rust toolchain via rustup
+* Rust toolchain via rustup
 * Vim
 * Git and GitHub
 * Typst and Okular for documentation
@@ -103,7 +57,7 @@ Compiler warnings are treated as problems to investigate rather than noise to ig
 
 ## Learning approach
 
-The repository follows an incremental approach:
+
 
 ## Documentation
 
